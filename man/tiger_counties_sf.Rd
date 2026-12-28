@@ -79,15 +79,12 @@ Returns simple feature (sf) of the entire US county boundary related geometric p
 provided by the US Census Bureau's TIGER/Line Shapefiles database. See
 \href{https://r-spatial.github.io/sf/articles/sf1.html}{Simple Features for R}
 for more information on simple features. Along with the geometries, additional county related
-variables are provided.  See \href{https://www2.census.gov/geo/pdfs/maps-data/data/tiger/tgrshp2022/TGRSHP2022_TechDoc_F-R.pdf}{Appendix I-3. Record Layout: County Subdivision State-based Shapefile)}
-for a description of county related variables of the sf file. For further information on the Census Bureau's shape files see
-\href{https://www2.census.gov/geo/pdfs/maps-data/data/tiger/tgrshp2021/TGRSHP2021_TechDoc_Ch3.pdf}{About the 2021 TIGER/Line Shapefiles}.
-From \href{https://www2.census.gov/geo/pdfs/maps-data/data/tiger/tgrshp2022/TGRSHP2022_TechDoc_Ch4.pdf}{Chapter 4.7 Counties and Equivalent Enties} --
+variables are provided.
+
 "Counties and equivalent entities are primary legal divisions of states. In most states, these entities are
 termed 'counties.'"
 
-A more generalized, recognizable version of the county geometries that has less download size is also available.  For more information on cartographic boundary files see
-\href{https://www.census.gov/programs-surveys/geography/technical-documentation/naming-convention/cartographic-boundary-file.html}{Cartographic Boundary File Description}.
+A more generalized, recognizable version of the county geometries that has less download size is also available.
 These files are available for vintages greater than 2013 with resolution 1:500k, 1:5m, 1:20m meters.
 
 Some earlier vintages may have NA for the crs so you may need to specify the 'crs_transform' to 3426.  Also

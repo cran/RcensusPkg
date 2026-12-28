@@ -28,7 +28,7 @@ test_that("tiger_states_sf()", {
     a_plot <- RplotterPkg::create_sf_plot(florida_general_sf)
   })
 
-  expect_true(is.ggplot(a_plot))
+  expect_true(is_ggplot(a_plot))
   vdiffr::expect_doppelganger("tiger_states_sf()", a_plot)
   expect_no_error(ggplot_build(a_plot))
 })

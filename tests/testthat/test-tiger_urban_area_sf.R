@@ -25,7 +25,7 @@ test_that("tiger_urban_area_sf()", {
     a_plot <- RplotterPkg::create_sf_plot(us_urban_areas_sf)
   })
 
-  expect_true(is.ggplot(a_plot))
+  expect_true(is_ggplot(a_plot))
   vdiffr::expect_doppelganger("tiger_urban_area_sf()", a_plot)
   expect_no_error(ggplot_build(a_plot))
 })

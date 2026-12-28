@@ -19,12 +19,12 @@
       4:                                                                                                                               SEX BY AGE BY AMBULATORY DIFFICULTY
       5:                                                                                      POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER
       6:                                                                                                                                SEX BY AGE BY SELF-CARE DIFFICULTY
-                                                           variables
-                                                              <char>
-      1: http://api.census.gov/data/2019/acs/acs5/groups/B17015.json
-      2: http://api.census.gov/data/2019/acs/acs5/groups/B18104.json
-      3: http://api.census.gov/data/2019/acs/acs5/groups/B17016.json
-      4: http://api.census.gov/data/2019/acs/acs5/groups/B18105.json
-      5: http://api.census.gov/data/2019/acs/acs5/groups/B17017.json
-      6: http://api.census.gov/data/2019/acs/acs5/groups/B18106.json
+                                                            variables
+                                                               <char>
+      1: https://api.census.gov/data/2019/acs/acs5/groups/B17015.json
+      2: https://api.census.gov/data/2019/acs/acs5/groups/B18104.json
+      3: https://api.census.gov/data/2019/acs/acs5/groups/B17016.json
+      4: https://api.census.gov/data/2019/acs/acs5/groups/B18105.json
+      5: https://api.census.gov/data/2019/acs/acs5/groups/B17017.json
+      6: https://api.census.gov/data/2019/acs/acs5/groups/B18106.json
 

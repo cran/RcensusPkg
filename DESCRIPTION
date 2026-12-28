@@ -1,11 +1,11 @@
 Package: RcensusPkg
 Type: Package
 Title: Easily Access US Census Bureau Survey and Geographic Data
-Version: 0.1.5
+Version: 0.1.6
 Authors@R: c(
     person(
       "Rick", "Dean",
-      email = "deanr3@bardstown.com",
+      email = "deandevl@pm.me",
       role = c("aut", "cre", "cph"),
       comment = c(ORCID = "0009-0005-8086-8436")
     )
@@ -33,11 +33,12 @@ Suggests: knitr (>= 1.4.9), testthat (>= 3.0.0), usethis (>= 3.1.0),
 Encoding: UTF-8
 Language: en-US
 LazyData: true
-RoxygenNote: 7.3.2
 Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.2
 NeedsCompilation: no
-Packaged: 2025-04-10 13:55:56 UTC; deanr
-Author: Rick Dean [aut, cre, cph] (<https://orcid.org/0009-0005-8086-8436>)
-Maintainer: Rick Dean <deanr3@bardstown.com>
+Packaged: 2026-12-15 13:43:05 UTC; deanr
+Author: Rick Dean [aut, cre, cph] (ORCID:
+    <https://orcid.org/0009-0005-8086-8436>)
+Maintainer: Rick Dean <deandevl@pm.me>
 Repository: CRAN
-Date/Publication: 2025-04-11 08:30:05 UTC
+Date/Publication: 2026-12-28 07:40:09 UTC

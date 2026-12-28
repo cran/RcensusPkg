@@ -78,17 +78,14 @@ Returns simple feature (sf) of state boundary related geometric polygons,
 provided by the US Census Bureau's TIGER/Line Shapefiles database. See
 \href{https://r-spatial.github.io/sf/articles/sf1.html}{Simple Features for R}
 for more information on simple features. Along with the geometries, additional state related
-variables are provided.  See \href{https://www2.census.gov/geo/pdfs/maps-data/data/tiger/tgrshp2022/TGRSHP2022_TechDoc_F-R.pdf}{Appendix P-5. Record Layout: State and Equivalent Entity National Shapefile)}
-for a description of state related variables of the sf file. For further information on the Census Bureau's shape files see
-\href{https://www2.census.gov/geo/pdfs/maps-data/data/tiger/tgrshp2021/TGRSHP2021_TechDoc_Ch3.pdf}{About the 2021 TIGER/Line Shapefiles}.
-From \href{https://www2.census.gov/geo/pdfs/maps-data/data/tiger/tgrshp2022/TGRSHP2022_TechDoc_Ch4.pdf}{Chapter 4.17 States and State Equivalent Entities} --
+variables are provided.
+
 "States and equivalent entities are the primary governmental divisions of the United States. In addition to
 the fifty states, the Census Bureau treats the District of Columbia, Puerto Rico, and the Island Areas
 (American Samoa, the Commonwealth of the Northern Mariana Islands, Guam, and the U.S. Virgin
 Islands) as statistical equivalents of states for the purpose of data presentation."
 
-A more generalized, recognizable version of the state geometries that has less download size is also available.  For more information on cartographic boundary files see
-\href{https://www.census.gov/programs-surveys/geography/technical-documentation/naming-convention/cartographic-boundary-file.html}{Cartographic Boundary File Description}.
+A more generalized, recognizable version of the state geometries that has less download size is also available.
 These files are available for vintages greater than 2013 with resolution 1:500k, 1:5m, 1:20m meters.
 
 The function returns the simple feature object which can easily be mapped (see \href{https://github.com/deandevl/RplotterPkg}{RplotterPkg::create_sf_plot()}) or

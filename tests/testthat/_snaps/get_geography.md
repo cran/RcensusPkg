@@ -29,4 +29,5 @@
       22:                                 school district (secondary)             960
       23:                                   school district (unified)             970
                                                                  name geoLevelDisplay
+                                                               <char>          <char>
 

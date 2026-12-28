@@ -17,10 +17,6 @@
 #'    \strong{AGE} \tab char - the specific age are values from 1 to 100\cr
 #'    \strong{SEX} \tab char - the specific sex with values 0 - Both, 1 - Male, 2 - Female
 #' }
-#' More details are available \href{https://api.census.gov/data/timeseries/idb/1year/variables.html}{here}.
-#'
-#' For the "5year", see \href{https://api.census.gov/data/timeseries/idb/5year/variables.html}{5year} and the 119 variable
-#'    names and descriptions.
 #'
 #' @param dataset A required string that selects the dataset of interest. Acceptable values are
 #'   "1year" or "5year".
@@ -32,7 +28,7 @@
 #'   If this logical parameter is \code{TRUE} then a long format is returned with variable names in one column (named "estimate") and
 #'   their respective values in another column (named "value").
 #' @param countries An optional string vector of country/area abbreviations (GENC Standard Countries and Areas) of interest.
-#'   GENC codes are available \href{https://nsgreg.nga.mil/registries/browse/results.jsp?registryType=genc&registerField=IE4&browseType=genc}{here}.
+#'   GENC codes are available \href{https://www.state.gov/independent-states-in-the-world/}{here}.
 #' @param ages An optional numeric that selects specific ages(0 to 100 range) from the 1year dataset. Default is all ages.
 #' @param sex An optional numeric vector to select the sex of interest from the 1year dataset. Acceptable values
 #'   0 - Both, 1 - Male, 2 - Female. Default is all three values for sex.

@@ -78,10 +78,8 @@ provided by the US Census Bureau's TIGER/Line Shapefiles database. See
 \href{https://r-spatial.github.io/sf/articles/sf1.html}{Simple Features for R}
 for more information on simple features.
 
-A more generalized, recognizable version of the CBSA geometries that has less download size is also available.  For more information on cartographic boundary files see
-\href{https://www.census.gov/programs-surveys/geography/technical-documentation/naming-convention/cartographic-boundary-file.html}{Cartographic Boundary File Description}.
+A more generalized, recognizable version of the CBSA geometries that has less download size is also available.
 These files are available for vintages greater than 2009 with resolution 1:500k, 1:5m, 1:20m meters.
-For descriptive information on CBSA see \href{https://www.census.gov/programs-surveys/metro-micro/about.html}{About}.
 
 The function returns the simple feature object which can easily be mapped (see \href{https://github.com/deandevl/RplotterPkg}{RplotterPkg::create_sf_plot()}) or
 joined with US Census Bureau demographic data. To help incorporate data files, this function

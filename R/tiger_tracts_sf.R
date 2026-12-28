@@ -12,16 +12,13 @@
 #'   provided by the US Census Bureau's TIGER/Line Shapefiles database. See
 #'   \href{https://r-spatial.github.io/sf/articles/sf1.html}{Simple Features for R}
 #'   for more information on simple features. Along with the geometries, additional tract related
-#'   variables are provided.  See \href{https://www2.census.gov/geo/pdfs/maps-data/data/tiger/tgrshp2022/TGRSHP2022_TechDoc_F-R.pdf}{Appendix G-3. Record Layout: Census Tract State-based Shapefile)}
-#'   for a description of tract related variables of the sf file. For further information on the Census Bureau's shape files see
-#'   \href{https://www2.census.gov/geo/pdfs/maps-data/data/tiger/tgrshp2021/TGRSHP2021_TechDoc_Ch3.pdf}{About the 2021 TIGER/Line Shapefiles}.
-#'   From \href{https://www2.census.gov/geo/pdfs/maps-data/data/tiger/tgrshp2022/TGRSHP2022_TechDoc_Ch4.pdf}{Chapter 4.4 Census Tracts} --
+#'   variables are provided.
+#'
 #'   "Census tracts are small and relatively permanent statistical subdivisions of a county or equivalent entity.
 #'   Local participants review and update census tracts prior to each decennial census as part of the Census
 #'   Bureau’s PSAP."
 #'
-#'  A more generalized, recognizable version of the tract geometries that has less download size is also available.  For more information on cartographic boundary files see
-#'     \href{https://www.census.gov/programs-surveys/geography/technical-documentation/naming-convention/cartographic-boundary-file.html}{Cartographic Boundary File Description}.
+#'  A more generalized, recognizable version of the tract geometries that has less download size is also available.
 #'     These files are available for vintages greater than 2013 with resolution 1:500k meters.
 #'
 #' The function returns the simple feature object which can easily be mapped (see \href{https://github.com/deandevl/RplotterPkg}{RplotterPkg::create_sf_plot()}) or

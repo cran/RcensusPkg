@@ -25,7 +25,7 @@ test_that("tiger_block_groups_sf()", {
   })
 
   a_plot <- RplotterPkg::create_sf_plot(dc_block_groups_sf)
-  expect_true(is.ggplot(a_plot))
+  expect_true(is_ggplot(a_plot))
   vdiffr::expect_doppelganger("tiger_block_groups_sf() plot", a_plot)
   expect_no_error(ggplot_build(a_plot))
 })

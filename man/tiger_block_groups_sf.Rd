@@ -78,18 +78,15 @@ Returns simple feature (sf) of US Census block group boundary related geometric 
 provided by the US Census Bureau's TIGER/Line Shapefiles database. See
 \href{https://r-spatial.github.io/sf/articles/sf1.html}{Simple Features for R}
 for more information on simple features. Along with the geometries, additional block group related
-variables are provided.  See \href{https://www2.census.gov/geo/pdfs/maps-data/data/tiger/tgrshp2022/TGRSHP2022_TechDoc_F-R.pdf}{Appendix G-2. Record Layout: Block Group State-based Shapefile)}
-for a description of block group related variables of the sf file. For further information on the Census Bureau's shape files see
-\href{https://www2.census.gov/geo/pdfs/maps-data/data/tiger/tgrshp2021/TGRSHP2021_TechDoc_Ch3.pdf}{About the 2021 TIGER/Line Shapefiles}.
-From \href{https://www2.census.gov/geo/pdfs/maps-data/data/tiger/tgrshp2022/TGRSHP2022_TechDoc_Ch4.pdf}{Chapter 4.3 Block Groups} --
+variables are provided.
+
 "Standard block groups are clusters of blocks within the same census tract that have the same first digit of
 their 4-character census block number (e.g., Blocks 3001, 3002, 3003 to 3999 in census tract 1210.02
 belong to block group 3). Current block groups do not always maintain these same block number to block
 group relationships due to boundary and feature changes that occur throughout the decade. A block group usually covers a contiguous area. Each census tract contains one or more block groups
 and block groups have unique numbers within census tract."
 
-A more generalized, recognizable version of the block group geometries that has less download size is also available.  For more information on cartographic boundary files see
-\href{https://www.census.gov/programs-surveys/geography/technical-documentation/naming-convention/cartographic-boundary-file.html}{Cartographic Boundary File Description}.
+A more generalized, recognizable version of the block group geometries that has less download size is also available.
 These files are available for vintages greater than 2013 with resolution 1:500k meters.
 
 Some earlier vintages may have NA for the crs so you may need to specify the \code{crs_transform} to 3426.  Also

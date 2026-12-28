@@ -8,22 +8,6 @@
 #'   Variables of interest can be specified individually or by group/table name.
 #'   Predicate phrases can be specified for filtering the results.
 #'
-#' @details
-#' See Census Bureau's publicly available
-#'  \href{https://www.census.gov/data/developers/data-sets.html}{datasets} for
-#'  dataset descriptions.
-#'
-#' Some of the more common Census Bureau datasets include:
-#'  \itemize{
-#'    \item\href{https://www.census.gov/data/developers/data-sets/acs-1year.html}{American Community Survey 1-year Data}
-#'    \item\href{https://www.census.gov/data/developers/data-sets/ACS-supplemental-data.html}{American Community Survey 1-year Supplemental Data}
-#'    \item\href{https://www.census.gov/data/developers/data-sets/acs-5year.html}{American Community Survey 5-Year Data}
-#'    \item\href{https://www.census.gov/data/developers/data-sets/decennial-census.html}{Decennial Census}
-#'    \item\href{https://www.census.gov/data/developers/data-sets/economic-census.html}{Economic Census}
-#'    \item\href{https://www.census.gov/data/developers/data-sets/popest-popproj/popest.html}{Population Estimates and Projections}
-#'    \item\href{https://www.census.gov/data/developers/data-sets/abs.html}{Annual Business Survey (ABS)}
-#'  }
-#'
 #' @param dataset A required string that sets the name of the data set of interest (e.g. "acs/acs5").
 #'  Descriptions/vintages for datasets can be found by running
 #'  \code{RcensusPkg::get_dataset_names()}.
@@ -34,9 +18,6 @@
 #' @param NAME_GEOID A logical which if \code{TRUE} will add "NAME" and "GEO_ID" variables to the 'vars' string vector.
 #'   The default is \code{TRUE}.
 #' @param predicates An optional vector of strings that adds data filtering.
-#'   See \href{https://www.census.gov/data/developers/guidance.html}{Census Data API User Guide} for
-#'   forming predicates and filtering or limiting variables. As noted in the guide each predicate must
-#'   start with an ampersand sign.
 #' @param group An optional string that names an entire group of similar variables to be retrieved.
 #'   For example the group value "B01001" would return values of all variables related to
 #'  "SEX BY AGE". To find available groups submit a dataset and vintage to \code{RcensusPkg::get_groups}.
@@ -63,7 +44,6 @@
 #' \dontrun{
 #'   # Requires Census Bureau API key
 #'   # ------American Community Survey 5-Year Data (2009-2021)-----------
-#'   # Description: https://www.census.gov/data/developers/data-sets/acs-5year.html
 #'
 #'   library(data.table)
 #'   library(httr2)

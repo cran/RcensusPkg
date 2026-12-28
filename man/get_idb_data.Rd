@@ -32,7 +32,7 @@ If this logical parameter is \code{TRUE} then a long format is returned with var
 their respective values in another column (named "value").}
 
 \item{countries}{An optional string vector of country/area abbreviations (GENC Standard Countries and Areas) of interest.
-GENC codes are available \href{https://nsgreg.nga.mil/registries/browse/results.jsp?registryType=genc&registerField=IE4&browseType=genc}{here}.}
+GENC codes are available \href{https://www.state.gov/independent-states-in-the-world/}{here}.}
 
 \item{ages}{An optional numeric that selects specific ages(0 to 100 range) from the 1year dataset. Default is all ages.}
 
@@ -66,10 +66,6 @@ For the "1year", a \code{data.table} is returned with the following columns:
 \strong{AGE} \tab char - the specific age are values from 1 to 100\cr
 \strong{SEX} \tab char - the specific sex with values 0 - Both, 1 - Male, 2 - Female
 }
-More details are available \href{https://api.census.gov/data/timeseries/idb/1year/variables.html}{here}.
-
-For the "5year", see \href{https://api.census.gov/data/timeseries/idb/5year/variables.html}{5year} and the 119 variable
-names and descriptions.
 }
 \examples{
 \dontrun{

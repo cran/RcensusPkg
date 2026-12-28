@@ -31,10 +31,7 @@ variable's integer values and corresponding label strings.
 
 The function will attempt to locate a Bureau's categorical variable by name and
 return a \code{data.table} with both the integer values and corresponding label strings. If
-the variable is not located then NULL is returned.  Definitions for the variables were
-obtained from
-\href{https://www.census.gov/data/developers/data-sets/popest-popproj/popest/popest-vars.Vintage_2019.html}{Population Estimates Categorical Variables}
-and other Bureau sources.
+the variable is not located then NULL is returned.
 }
 \examples{
 library(data.table)

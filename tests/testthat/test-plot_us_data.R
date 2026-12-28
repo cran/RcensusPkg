@@ -27,7 +27,7 @@ test_that("plot_us_data() default", {
       delete_files = FALSE
     )
   })
-  expect_true(is.ggplot(a_plot))
+  expect_true(is_ggplot(a_plot))
   vdiffr::expect_doppelganger("plot_us_data() default", a_plot)
   expect_no_error(ggplot_build(a_plot))
 })
@@ -53,7 +53,7 @@ test_that("plot_us_data() discrete",{
       sf_color = "white"
     )
   })
-  expect_true(is.ggplot(a_plot))
+  expect_true(is_ggplot(a_plot))
   vdiffr::expect_doppelganger("plot_us_data() discrete", a_plot)
   expect_no_error(ggplot_build(a_plot))
 })
